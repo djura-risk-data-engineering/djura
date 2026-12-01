@@ -354,10 +354,10 @@ class IntensityMeasure:
     def get_pgd(self, acc: List[float], dt: float) -> float:
         """Get peak ground displacement (PGD) in [m]
 
-        The acceleration is integrated twice as given, without baseline correction
-        or filtering, so a residual offset grows quadratically. Pass a processed
-        record (baseline-corrected and band-pass filtered); PGD is also sensitive
-        to the high-pass corner chosen during processing.
+        The acceleration is integrated twice as given, without baseline
+        correction or filtering, so a residual offset grows quadratically.
+        Pass a processed record (baseline-corrected and band-pass filtered);
+        PGD is also sensitive to the high-pass corner chosen during processing.
 
         Parameters
         ----------
